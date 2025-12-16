@@ -1,0 +1,11 @@
+{
+    "name": "Preregistrasi",
+    "alias": "preregistrasi",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Preregistrasi\\app\\Providers\\PreregistrasiServiceProvider"
+    ],
+    "files": []
+}

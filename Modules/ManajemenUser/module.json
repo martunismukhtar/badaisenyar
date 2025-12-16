@@ -1,0 +1,11 @@
+{
+    "name": "ManajemenUser",
+    "alias": "manajemenuser",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\ManajemenUser\\app\\Providers\\ManajemenUserServiceProvider"
+    ],
+    "files": []
+}

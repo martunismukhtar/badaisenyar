@@ -1,0 +1,11 @@
+{
+    "name": "Registrasi",
+    "alias": "registrasi",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Registrasi\\app\\Providers\\RegistrasiServiceProvider"
+    ],
+    "files": []
+}

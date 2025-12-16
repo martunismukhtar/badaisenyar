@@ -1,0 +1,11 @@
+{
+    "name": "Referensi",
+    "alias": "referensi",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Referensi\\app\\Providers\\ReferensiServiceProvider"
+    ],
+    "files": []
+}
