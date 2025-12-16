@@ -16,7 +16,8 @@ class MapsController extends Controller
      */
     public function index()
     {
-        return view('maps::index');
+        $map_api = config('map.map_api');
+        return view('maps::index', compact('map_api'));
     }
 
     /**

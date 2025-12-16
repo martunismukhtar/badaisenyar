@@ -1,0 +1,23 @@
+services:
+  app:
+    build: .
+    container_name: badai-senyar
+    working_dir: /var/www/html
+    volumes:
+      - ./app:/var/www/html/app
+      - ./Modules:/var/www/html/Modules
+      - ./tests:/var/www/html/tests
+      - ./routes:/var/www/html/routes
+      - ./resources:/var/www/html/resources
+      - ./database:/var/www/html/database
+      - ./public:/var/www/html/public
+      - ./config:/var/www/html/config
+      - ./storage:/var/www/html/storage
+    ports:
+      - "8100:8100"
+    command: php artisan serve --host=0.0.0.0 --port=8100
+    env_file:
+      - .env
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
